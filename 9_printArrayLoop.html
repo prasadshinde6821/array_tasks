@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>printArrayLoop</title>
+</head>
+<body>
+
+<h1>Print Array</h1>
+<p id="output"></p>
+
+<script>
+    let fruits = ["Apple", "Banana", "Mango"];
+
+    let result = "";
+
+    for (let i = 0; i < fruits.length; i++) {
+        result += fruits[i] + "<br>";
+        console.log(fruits[i]);
+    }
+
+    document.getElementById("output").innerHTML = result;
+</script>
+
+</body>
+</html>
